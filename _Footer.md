@@ -1,1 +1,0 @@
-inteliencia aritidicial
