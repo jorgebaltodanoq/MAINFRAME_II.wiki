@@ -1,4 +1,4 @@
-# PROYECTO DE INTELIGENCIA ARTIFICIAL 
+# PROYECTO DE INNOVACIÓN E INTELIGENCIA ARTIFICIAL 
 
 ![Machine Learning](https://www.1and1.es/digitalguide/fileadmin/DigitalGuide/Teaser/machine-learning-t.jpg)
 
