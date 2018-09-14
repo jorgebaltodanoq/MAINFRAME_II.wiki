@@ -1,4 +1,4 @@
-# PROYECTO DE INNOVACIÓN E INTELIGENCIA ARTIFICIAL 
+# APLICATIVO DE REALIDAD AUMENTADA PARA LA EDUCACIÓN Y PRESENTACIÓN DE RESULTADOS EN SHINY DASHBOARD
 
 ![Machine Learning](https://www.1and1.es/digitalguide/fileadmin/DigitalGuide/Teaser/machine-learning-t.jpg)
 
