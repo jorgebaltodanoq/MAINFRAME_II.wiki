@@ -13,6 +13,7 @@
 * Propuesta de problema de la definición problema de investigación
 * Resume del primer papers
 
+
 ### PLATAFORMA DE IMPLEMENTACION 
 * Configuración de plataforma AZURE
 * Configuración de Maquina Virtual Linux 
