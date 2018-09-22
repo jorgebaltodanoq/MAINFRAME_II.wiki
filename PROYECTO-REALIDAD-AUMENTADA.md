@@ -2,17 +2,9 @@
 
 ![Machine Learning](https://www.1and1.es/digitalguide/fileadmin/DigitalGuide/Teaser/machine-learning-t.jpg)
 
-## DOCUMENTACIÓN DEL PROYECTO
+## DEFINICIÓN PROBLEMA INVESTIGACIÓN
 
-### ENTENDIMIENTO DEL NEGOCIO
---- 
-* Especificación del Proceso de Negocio Involucrado
-* Diagrama Procesos Negocio
-
-### DEFINICIÓN PROBLEMA INVESTIGACIÓN
---- 
-* Descripción de la realidad problemática
-
+### Descripción de la realidad problemática
 En el mundo siempre han existidos tecnologías que surgen de forma experimental, en entornos de exclusivos para especialistas investigadores, pero con el pasar del tiempo se vuelven más accesibles, tanto para productores de contenidos, desarrolladores y docentes **(Ramírez, 2017)**. 
 
 Es ahí donde se debe aprovechar las tecnologías para áreas delicadas como la educación superior, que es clave para el desarrollo de los países pues permite la generación y acumulación de capital humano, lo que a su vez permite elevar la productividad de la economía **(UNESCO, 2008)**. En el ámbito educativo, cada vez es más frecuente la incorporación de tecnologías que aportan un enriquecimiento al proceso enseñanza-aprendizaje permitiendo una adquisición integral de los conocimientos **(Alegria,2017)**.
@@ -41,15 +33,18 @@ guide to AR. Massachusetts: Syngress.
   
 |Documento | Descargar|
 |----------|----------|
-|a plataforma para realidad aumentada en Educación Superior|wewewe|
-|Informe-Bienal-sobre-realidad-un.compressed|wewewewe|
-|Realidad Aumentada Educación|wewewew|
-
+|Una plataforma para realidad aumentada en Educación Superior|https://goo.gl/B9Q1PK|
+|Informe Bienal sobre realidad aumentada|https://goo.gl/zaTnCC|
+|Realidad Aumentada Educación|https://goo.gl/MD9fWC|
+---
                     
- 
-* Propuesta de problema de la definición problema de investigación
-* Resume del primer papers
+### Propuesta de problema de la definición problema de investigación
+### Resume del primer papers
 
+### ENTENDIMIENTO DEL NEGOCIO
+--- 
+* Especificación del Proceso de Negocio Involucrado
+* Diagrama Procesos Negocio
 
 ### PLATAFORMA DE IMPLEMENTACION 
 * Configuración de plataforma AZURE
