@@ -1,4 +1,4 @@
-# APLICATIVO DE REALIDAD AUMENTADA PARA LA EDUCACIÓN Y PRESENTACIÓN DE RESULTADOS EN SHINY DASHBOARD
+## APLICATIVO DE REALIDAD AUMENTADA PARA LA ENSEÑANZA DE ESTRUCTURA DE DATOS Y PRESENTACIÓN DE RESULTADOS EN SHINY DASHBOARD
 
 ![Machine Learning](https://www.1and1.es/digitalguide/fileadmin/DigitalGuide/Teaser/machine-learning-t.jpg)
 
@@ -47,10 +47,17 @@ El objetivo final es lograr que los alumnos asimilen los conocimientos interactu
 ---
 ### 1.3. Presentación de Paper 
 
-### ENTENDIMIENTO DEL NEGOCIO
---- 
-* Especificación del Proceso de Negocio Involucrado
-* Diagrama Procesos Negocio
+RESUMIDO POR|   TITULO  | ENLACE
+------------|----------|--------
+|Jorge Baltodano | Aplicación Móvil de Realidad Aumentada para la Enseñanza de la Clasificación de Seres Vivos |
+|Jorge Baltodano|Realidad Aumentada  como Apoyo a la Formación de Ingenieros Industriales|
+|Joshua Silva|Realidad Aumentada en la Educación: Una Tecnología Emergente|
+|Joshua Silva|Realidad Aumentada como Recurso Didáctico en la Enseñanza Universitaria |
+---
+### 2. ENTENDIMIENTO DEL NEGOCIO
+
+##2.1. Especificación del Proceso de Negocio Involucrado
+##2.2. Diagrama Procesos Negocio
 
 ### PLATAFORMA DE IMPLEMENTACION 
 * Configuración de plataforma AZURE
