@@ -54,13 +54,33 @@ RESUMIDO POR|   TITULO  | ENLACE
 |Joshua Silva|Realidad Aumentada en la Educación: Una Tecnología Emergente|https://goo.gl/Y4siFZ
 |Joshua Silva|Realidad Aumentada como Recurso Didáctico en la Enseñanza Universitaria |https://goo.gl/3Vxbcp
 ---
-### 2. ENTENDIMIENTO DEL NEGOCIO
+## 2. ENTENDIMIENTO DEL NEGOCIO
 
-## 2.1. Elaboración Project Charter
-## 2.2. Elaboración del Alcance
-## 2.3. Elaboración del Cronograma Actividades
-## 2.4. Elaboración de Papers
-## 2.5. Documentación en GitHub
+### 2.1. Elaboración Project Charter
+Elaborar el Project Charter es el objetivo para dar a conocer todas las especificaciones del proyecto a desarrollar como:
+ * Nombre Proyecto
+ * Descripción
+ *Objetivos
+ * Alcance
+ * Limitaciones
+ * Roles
+ * Recursos
+ * Etc.
+
+|DESCRIPCION | ENLACE|
+-------------|--------
+|Project Charter|https://goo.gl/6mzeAp
+
+### 2.2. Elaboración del Cronograma Actividades
+Con el objetivo de proporcionar nuestro avance de formal general por fechas y entregables cada semana detallamos el cronograma de actividades.
+
+|DESCRIPCION | ANLACE |
+-------------|---------
+|Diagrama Actividades|https://goo.gl/3mucYv|
+
+
+### 2.3. Elaboración de Papers
+### 2.4. Documentación en GitHub
 
 ### PLATAFORMA DE IMPLEMENTACION 
 * Configuración de plataforma AZURE
