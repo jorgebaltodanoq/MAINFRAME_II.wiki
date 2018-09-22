@@ -56,8 +56,11 @@ RESUMIDO POR|   TITULO  | ENLACE
 ---
 ### 2. ENTENDIMIENTO DEL NEGOCIO
 
-##2.1. Especificación del Proceso de Negocio Involucrado
-##2.2. Diagrama Procesos Negocio
+## 2.1. Elaboración Project Charter
+## 2.2. Elaboración del Alcance
+## 2.3. Elaboración del Cronograma Actividades
+## 2.4. Elaboración de Papers
+## 2.5. Documentación en GitHub
 
 ### PLATAFORMA DE IMPLEMENTACION 
 * Configuración de plataforma AZURE
