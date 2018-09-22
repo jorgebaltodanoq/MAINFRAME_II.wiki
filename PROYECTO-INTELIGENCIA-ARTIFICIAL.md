@@ -8,8 +8,29 @@
 * Especificación del Proceso de Negocio Involucrado
 * Diagrama Procesos Negocio
 
-### DEFINICIÓN PROBLEMA INVESTIGACIÓN 
+### DEFINICIÓN PROBLEMA INVESTIGACIÓN
+ 
 * Descripción de la realidad problemática
+
+En el mundo siempre han existidos tecnologías que surgen de forma experimental, en entornos de exclusivos para especialistas investigadores, pero con el pasar del tiempo se vuelven más accesibles, tanto para productores de contenidos, desarrolladores y docentes **(Ramírez, 2017)**. 
+
+Es ahí donde se debe aprovechar las tecnologías para áreas delicadas como la educación superior, que es clave para el desarrollo de los países pues permite la generación y acumulación de capital humano, lo que a su vez permite elevar la productividad de la economía **(UNESCO, 2008)**. En el ámbito educativo, cada vez es más frecuente la incorporación de tecnologías que aportan un enriquecimiento al proceso enseñanza-aprendizaje permitiendo una adquisición integral de los conocimientos **(Alegria,2017)**.
+
+Entre estas tecnologías tenemos, la realidad aumentada (RA), que brinda la habilidad de transferir información útil al espectro visual, en tiempo real y en cualquier lugar.
+
+REFERENCIAS BIBLIOGRÁFICAS
+
+BIBLIOGRAFÍA
+
+* http://oa.upm.es/45985/1/Realidad_Aumentada__Educacion.pdf
+* https://documentos.redclara.net/bitstream/10786/1286/1/126%20ARprende%20Una%20plataforma%20para%20realidad%20aumentada%20en%20Educaci%C3%B3n%20Superior.pdf
+* https://es.linkedin.com/pulse/la-realidad-aumentada-en-educaci%C3%B3n-superior-sergio-bravo-cucci
+* http://bdigital.unal.edu.co/7416/1/raulatria.20121.pdf
+* http://bdigital.unal.edu.co/1267/2/01PREL01.pdf
+* http://www.scielo.br/pdf/aval/v16n3/v16n1a08
+* https://www.sunedu.gob.pe/informe-bienal-sobre-realidad-universitaria/
+ 
+
 * Propuesta de problema de la definición problema de investigación
 * Resume del primer papers
 
