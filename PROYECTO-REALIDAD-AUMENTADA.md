@@ -2,16 +2,16 @@
 
 ![Machine Learning](https://www.1and1.es/digitalguide/fileadmin/DigitalGuide/Teaser/machine-learning-t.jpg)
 
-## DEFINICIÓN PROBLEMA INVESTIGACIÓN
+## 1. DEFINICIÓN PROBLEMA INVESTIGACIÓN
 
-### Descripción de la realidad problemática
+### 1.1. Descripción de la Realidad Problemática
 En el mundo siempre han existidos tecnologías que surgen de forma experimental, en entornos de exclusivos para especialistas investigadores, pero con el pasar del tiempo se vuelven más accesibles, tanto para productores de contenidos, desarrolladores y docentes **(Ramírez, 2017)**. 
 
 Es ahí donde se debe aprovechar las tecnologías para áreas delicadas como la educación superior, que es clave para el desarrollo de los países pues permite la generación y acumulación de capital humano, lo que a su vez permite elevar la productividad de la economía **(UNESCO, 2008)**. En el ámbito educativo, cada vez es más frecuente la incorporación de tecnologías que aportan un enriquecimiento al proceso enseñanza-aprendizaje permitiendo una adquisición integral de los conocimientos **(Alegria,2017)**.
 
 Entre estas tecnologías tenemos, la realidad aumentada (RA), que brinda la habilidad de transferir información útil al espectro visual, en tiempo real y en cualquier lugar.
 
-**REFERENCIAS BIBLIOGRÁFICAS**
+**REFERENCIAS BIBLIOGRÁFICAS:**
 * Carracedo J.,Martínez C.. (2012, Mayo). Realidad Aumentada: Una Alternativa Metodológica en la Educación Primaria Nicaragüense. IEEE-RITA, 7, 102-108.
 * Plan estratégico, Universidad Del Atlántico. 2009-2019. Informe sobre calidad,
 pertinencia y retos de la Universidad del Atlántico. Recuperado Agosto del 2015.
@@ -19,7 +19,7 @@ http://www.uniatlantico.edu.co/uatlantico/pdf/arc_5016.pdf
 * Kipper, G. y Rampolla, J. (2012). Augmented reality: an emerging technologies
 guide to AR. Massachusetts: Syngress.
 
-**BIBLIOGRAFÍA**
+**BIBLIOGRAFÍA:**
 
 * http://oa.upm.es/45985/1/Realidad_Aumentada__Educacion.pdf 
 * https://documentos.redclara.net/bitstream/10786/1286/1/126%20ARprende%20Una%20plataforma%20para%20realidad%20aumentada%20en%20Educaci%C3%B3n%20Superior.pdf
@@ -29,7 +29,7 @@ guide to AR. Massachusetts: Syngress.
 * http://www.scielo.br/pdf/aval/v16n3/v16n1a08
 * https://www.sunedu.gob.pe/informe-bienal-sobre-realidad-universitaria/
  
-**ANEXO**
+**ANEXO:**
   
 |Documento | Descargar|
 |----------|----------|
@@ -38,8 +38,14 @@ guide to AR. Massachusetts: Syngress.
 |Realidad Aumentada Educación|https://goo.gl/MD9fWC|
 ---
                     
-### Propuesta de problema de la definición problema de investigación
-### Resume del primer papers
+### 1.2. Propuesta de Solución al Problema
+Con un enfoque más productivo en torno al proceso de **aprendizaje-enseñanza** y mejor captación de los conocimientos, se ha planteado la implementación de un aplicativo basado en **Realidad Aumentada** para potenciar el aprendizaje en la materia de Estructura de datos.
+
+El propósito del aplicativo de **Realidad Aumentada** es complementar el aprendizaje en la materia antes mencionada, con la visualización de los diferentes tópicos que se impartan en clase, siendo estos visualizados en tiempo real y en 3 dimensiones para mayor interactividad.
+El objetivo final es lograr que los alumnos asimilen los conocimientos interactuando y participando de forma directa.
+
+---
+### 1.3. Presentación de Paper 
 
 ### ENTENDIMIENTO DEL NEGOCIO
 --- 
