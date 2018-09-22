@@ -84,6 +84,9 @@ Con el objetivo de proporcionar nuestro avance de formal general por fechas y en
 
 ### PLATAFORMA DE IMPLEMENTACION 
 * Configuración de plataforma AZURE
+Para la realización del Proyecto y fines mismo, se ha hecho uso de la plataforma AZURE para la instalación del resto de herramientas.
+![Implementacion Azure](https://mega.nz/#!rws1ATQJ!3yaGVxKm_Bgy8_NApICik11xTpBiBzRXAeHKix3EvPE)
+
 * Configuración de Maquina Virtual Linux 
 * Configuración de Apache (Servidor web)
 * Configuración de Rstudio Server
