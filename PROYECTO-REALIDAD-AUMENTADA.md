@@ -5,11 +5,12 @@
 ## DOCUMENTACIÓN DEL PROYECTO
 
 ### ENTENDIMIENTO DEL NEGOCIO
+--- 
 * Especificación del Proceso de Negocio Involucrado
 * Diagrama Procesos Negocio
 
 ### DEFINICIÓN PROBLEMA INVESTIGACIÓN
- 
+--- 
 * Descripción de la realidad problemática
 
 En el mundo siempre han existidos tecnologías que surgen de forma experimental, en entornos de exclusivos para especialistas investigadores, pero con el pasar del tiempo se vuelven más accesibles, tanto para productores de contenidos, desarrolladores y docentes **(Ramírez, 2017)**. 
@@ -18,11 +19,17 @@ Es ahí donde se debe aprovechar las tecnologías para áreas delicadas como la 
 
 Entre estas tecnologías tenemos, la realidad aumentada (RA), que brinda la habilidad de transferir información útil al espectro visual, en tiempo real y en cualquier lugar.
 
-REFERENCIAS BIBLIOGRÁFICAS
+**REFERENCIAS BIBLIOGRÁFICAS**
+* Carracedo J.,Martínez C.. (2012, Mayo). Realidad Aumentada: Una Alternativa Metodológica en la Educación Primaria Nicaragüense. IEEE-RITA, 7, 102-108.
+* Plan estratégico, Universidad Del Atlántico. 2009-2019. Informe sobre calidad,
+pertinencia y retos de la Universidad del Atlántico. Recuperado Agosto del 2015.
+http://www.uniatlantico.edu.co/uatlantico/pdf/arc_5016.pdf
+* Kipper, G. y Rampolla, J. (2012). Augmented reality: an emerging technologies
+guide to AR. Massachusetts: Syngress.
 
-BIBLIOGRAFÍA
+**BIBLIOGRAFÍA**
 
-* http://oa.upm.es/45985/1/Realidad_Aumentada__Educacion.pdf
+* http://oa.upm.es/45985/1/Realidad_Aumentada__Educacion.pdf 
 * https://documentos.redclara.net/bitstream/10786/1286/1/126%20ARprende%20Una%20plataforma%20para%20realidad%20aumentada%20en%20Educaci%C3%B3n%20Superior.pdf
 * https://es.linkedin.com/pulse/la-realidad-aumentada-en-educaci%C3%B3n-superior-sergio-bravo-cucci
 * http://bdigital.unal.edu.co/7416/1/raulatria.20121.pdf
@@ -30,7 +37,21 @@ BIBLIOGRAFÍA
 * http://www.scielo.br/pdf/aval/v16n3/v16n1a08
 * https://www.sunedu.gob.pe/informe-bienal-sobre-realidad-universitaria/
  
+**ANEX**
 
+Documento | Descarga
+-------------------
+Una plataforma para realidad aumentada en Educación Superior|
+Informe-Bienal-sobre-realidad-un.compressed     |    
+Realidad_Aumentada__Educacion|    
+
+|Documento | Descargar|
+|----------|----------|
+|----------|----------|
+|----------|----------|
+|----------|----------|
+                    
+ 
 * Propuesta de problema de la definición problema de investigación
 * Resume del primer papers
 
