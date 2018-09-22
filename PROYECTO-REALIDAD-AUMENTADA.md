@@ -49,10 +49,10 @@ El objetivo final es lograr que los alumnos asimilen los conocimientos interactu
 
 RESUMIDO POR|   TITULO  | ENLACE
 ------------|----------|--------
-|Jorge Baltodano | Aplicación Móvil de Realidad Aumentada para la Enseñanza de la Clasificación de Seres Vivos |
-|Jorge Baltodano|Realidad Aumentada  como Apoyo a la Formación de Ingenieros Industriales|
-|Joshua Silva|Realidad Aumentada en la Educación: Una Tecnología Emergente|
-|Joshua Silva|Realidad Aumentada como Recurso Didáctico en la Enseñanza Universitaria |
+|Jorge Baltodano | Aplicación Móvil de Realidad Aumentada para la Enseñanza de la Clasificación de Seres Vivos |https://goo.gl/M4EHm9
+|Jorge Baltodano|Realidad Aumentada  como Apoyo a la Formación de Ingenieros Industriales|https://goo.gl/FCpy8a
+|Joshua Silva|Realidad Aumentada en la Educación: Una Tecnología Emergente|https://goo.gl/Y4siFZ
+|Joshua Silva|Realidad Aumentada como Recurso Didáctico en la Enseñanza Universitaria |https://goo.gl/3Vxbcp
 ---
 ### 2. ENTENDIMIENTO DEL NEGOCIO
 
