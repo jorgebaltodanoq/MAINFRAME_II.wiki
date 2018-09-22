@@ -37,19 +37,14 @@ guide to AR. Massachusetts: Syngress.
 * http://www.scielo.br/pdf/aval/v16n3/v16n1a08
 * https://www.sunedu.gob.pe/informe-bienal-sobre-realidad-universitaria/
  
-**ANEX**
-
-Documento | Descarga
--------------------
-Una plataforma para realidad aumentada en Educación Superior|
-Informe-Bienal-sobre-realidad-un.compressed     |    
-Realidad_Aumentada__Educacion|    
-
+**ANEXO**
+  
 |Documento | Descargar|
 |----------|----------|
-|----------|----------|
-|----------|----------|
-|----------|----------|
+|a plataforma para realidad aumentada en Educación Superior|wewewe|
+|Informe-Bienal-sobre-realidad-un.compressed|wewewewe|
+|Realidad Aumentada Educación|wewewew|
+
                     
  
 * Propuesta de problema de la definición problema de investigación
