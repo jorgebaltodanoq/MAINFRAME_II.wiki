@@ -56,7 +56,7 @@ RESUMIDO POR|   TITULO  | ENLACE
 ---
 ## 2. ENTENDIMIENTO DEL NEGOCIO
 
-### 2.1. Elaboración Project Charter
+#### 2.1. Elaboración Project Charter
 Elaborar el Project Charter es el objetivo para dar a conocer todas las especificaciones del proyecto a desarrollar como:
  * Nombre Proyecto
  * Descripción
@@ -71,7 +71,7 @@ Elaborar el Project Charter es el objetivo para dar a conocer todas las especifi
 -------------|--------
 |Project Charter|https://goo.gl/6mzeAp
 
-### 2.2. Elaboración del Cronograma Actividades
+#### 2.2. Elaboración del Cronograma Actividades
 Con el objetivo de proporcionar nuestro avance de formal general por fechas y entregables cada semana detallamos el cronograma de actividades.
 
 |DESCRIPCION | ANLACE |
@@ -79,20 +79,64 @@ Con el objetivo de proporcionar nuestro avance de formal general por fechas y en
 |Diagrama Actividades|https://goo.gl/3mucYv|
 
 
-### 2.3. Elaboración de Papers
-### 2.4. Documentación en GitHub
+#### 2.3. Elaboración de Papers
+#### 2.4. Presentación Demo N1
 
-### PLATAFORMA DE IMPLEMENTACION 
-* Configuración de plataforma AZURE
+## 3.PLATAFORMA DE IMPLEMENTACION 
+
+> Configuración de plataforma AZURE 
+
 Para la realización del Proyecto y fines mismo, se ha hecho uso de la plataforma AZURE para la instalación del resto de herramientas.
-![Implementacion Azure](https://mega.nz/#!rws1ATQJ!3yaGVxKm_Bgy8_NApICik11xTpBiBzRXAeHKix3EvPE)
 
-* Configuración de Maquina Virtual Linux 
-* Configuración de Apache (Servidor web)
-* Configuración de Rstudio Server
-* Configuración de MariaDB (Servidor)
-* Configuración de Jupyter Lab
-* Lenguajes Programacion C++, R. php, Python ,bash 
+![Plataforma AZURE](https://i.imgur.com/yWwXyyt.jpg)
+
+> Configuración de Maquina Virtual Linux 
+
+Para la realización e instalacion de los programas como Rstudio server, Jupyter lab, phpmyadmin, mariadb se ha utilizado como sistema operativo Ubuntu 16.04.5 LTS.
+![Ubuntu Azure](https://i.imgur.com/9GOHf98.jpg) 
+
+> Configuración de Apache (Servidor web)
+
+Para la instalación de Phpmyadmin y mariadb se ha utilizado  el servidor web **APACHE
+![Apache](https://i.imgur.com/fnVLFrb.jpg)
+
+> Configuración de Rstudio Server
+
+Para la utilización del lenguaje R se hará uso de **RServerStudio,además servirá para la utilización de varios paquetes indispensables para el proyecto, entre ellos tenemos: shiny, shinyDashborad, Dplyr, ect.
+![R server Studio](https://i.imgur.com/pPTXsjB.jpg)
+
+> Configuración de MariaDB (Servidor)
+
+Para la carga de los datos masivos y el almacenamiento preliminar para el preprocesamiento de datos.
+![MariaDb](https://i.imgur.com/luZjIxs.jpg)
+
+> Configuración de Jupyter Lab
+
+Jupyter Lab es un cuaderno que permite la integración de varios kernel para lenguajes de programación, especialmente servirá para python y R según las necesidades del proyecto.
+![Jupyter Lab](https://i.imgur.com/013FI9Z.jpg)
+
+> Configuración de Unity 3D
+
+Unity es el motor de Base de datos para poder lograr el proyecto de realidad aumentada y posiblemente realidad mixta
+![Unity](https://i.imgur.com/2e3IJ8H.jpg)
+
+> Configuración de Vuforia
+
+Vuforia es un framework para unity para poder hacer realidad aumentada y poder lograr ver los objetos en otra realidad
+![Vuforia](https://i.imgur.com/OaK6nEE.jpg)
+
+> Configuración de Blender 3D
+
+La herramienta Blender 3D permitirá el modelamiento de objetos 3D para poder tener un mejor desempeño y visualización con realidad aumentada.
+![Blender 3D](https://i.imgur.com/YIxaban.jpg)
+
+> Lenguajes Programacion C++, R. php, Python ,bash 
+
+Uso del Lenguaje R
+![Lenguaje R](https://i.imgur.com/QCFpZEh.jpg)
+
+Uso del Lenguaje Python
+![Lenguaje R](https://i.imgur.com/vTWN7K3.jpg)
 
 ### RECOLECCIÓN DE DATOS Y DATASETS
 * Manejo de  Dataset Publicos
